@@ -10,3 +10,25 @@ updates:
     open-pull-requests-limit: 5
     commit-message:
       prefix: ci
+  - package-ecosystem: gradle
+    directory: /seed-auth/backend
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: UTC
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: deps
+  - package-ecosystem: docker-compose
+    directories:
+      - /db
+      - /seed-auth
+    schedule:
+      interval: weekly
+      day: monday
+      time: "09:00"
+      timezone: UTC
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: docker
